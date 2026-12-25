@@ -2,32 +2,32 @@
   "v": 2,
   "items": [
     {
-      "maWeb": 26122202,
+      "maWeb": 26122501,
       "android": "3.0.40+201",
       "ios": null,
-      "url": "https://github.com/bs-ec/u_msb/releases/download/r26122202/p.bin",
-      "sha256": "f5133a88ca1b52277f54cc8196e98a4cd1a6484d2082bc72300f88b8aa2c0077",
-      "sig": "JPogzLJs4m6FW6MrsQoqqRtLnyqE/0GtyMV7da0Fi/qVBpghhKun9nebcCXxfvCuSg9XZI/pDLd0BMjuEmKo5piy6/041FGxpyFc2eJDNGasEKoyHwkmm7YYQhjbG+lVHPVFp/VbpQ93t+QRtaosbzIAOdCawR97ovepDFD/CXs/7zp+yq27xutxAvIoIjhH8eeBXRMa3fhc+P0NknK+WCNQiOF1XjfPwxe4+kKy+MulgORE0fH0zZh5PSQ5Norcavi+1T/NK+Ai1BBCH8rDDNQ8rKfLv75n7n8gLwsQCSXynQTigrTm1i3TgANV0b0gl0RvIekJWrgVeqnno3HeBw==",
+      "url": "https://github.com/bs-ec/u_msb/releases/download/r26122501/p.bin",
+      "sha256": "0c26e5cb47cd7d5e9696e65073607bba9f0cd7ab6acb231ea6e5c5d207e4584f",
+      "sig": "q7HaKHYP5QIBdEuc3D1NWsaN4Sddko2DHXS93TZVR8onw8doWwRkzh1VqzfLYEhr038Xk32b+ne+wd9wh+HoEvmDaQRA14aJM7PtNV2uKwc/29kc4wbWC4ODxukPTexM07R8h+QjKasnpwv0OHX3Y3Rgv6CCXlwATluX6RbQKeVKCXQvQVwjqBwGACuBTTEAgQyV8FIs9KL/SnJMXWpRvDi52kR6W398upwVFPjxaHDCUf3xCopvG6GzEL5NLRp43OuoM8X48HMcJPwfvCY1hyGc6eF05XIaVMUOVviApAJut5Nbm9Y8lG8XeWHgDtSciTLDbjCXDOdgoM3W7Vfflw==",
       "batBuoc": false,
       "ghiChu": "Cải thiện hiệu năng, sửa lỗi"
     },
     {
-      "maWeb": 26122202,
+      "maWeb": 26122501,
       "android": null,
       "ios": "3.0.40+201",
-      "url": "https://github.com/bs-ec/u_msb/releases/download/r26122202/p.bin",
-      "sha256": "f5133a88ca1b52277f54cc8196e98a4cd1a6484d2082bc72300f88b8aa2c0077",
-      "sig": "JPogzLJs4m6FW6MrsQoqqRtLnyqE/0GtyMV7da0Fi/qVBpghhKun9nebcCXxfvCuSg9XZI/pDLd0BMjuEmKo5piy6/041FGxpyFc2eJDNGasEKoyHwkmm7YYQhjbG+lVHPVFp/VbpQ93t+QRtaosbzIAOdCawR97ovepDFD/CXs/7zp+yq27xutxAvIoIjhH8eeBXRMa3fhc+P0NknK+WCNQiOF1XjfPwxe4+kKy+MulgORE0fH0zZh5PSQ5Norcavi+1T/NK+Ai1BBCH8rDDNQ8rKfLv75n7n8gLwsQCSXynQTigrTm1i3TgANV0b0gl0RvIekJWrgVeqnno3HeBw==",
+      "url": "https://github.com/bs-ec/u_msb/releases/download/r26122501/p.bin",
+      "sha256": "0c26e5cb47cd7d5e9696e65073607bba9f0cd7ab6acb231ea6e5c5d207e4584f",
+      "sig": "q7HaKHYP5QIBdEuc3D1NWsaN4Sddko2DHXS93TZVR8onw8doWwRkzh1VqzfLYEhr038Xk32b+ne+wd9wh+HoEvmDaQRA14aJM7PtNV2uKwc/29kc4wbWC4ODxukPTexM07R8h+QjKasnpwv0OHX3Y3Rgv6CCXlwATluX6RbQKeVKCXQvQVwjqBwGACuBTTEAgQyV8FIs9KL/SnJMXWpRvDi52kR6W398upwVFPjxaHDCUf3xCopvG6GzEL5NLRp43OuoM8X48HMcJPwfvCY1hyGc6eF05XIaVMUOVviApAJut5Nbm9Y8lG8XeWHgDtSciTLDbjCXDOdgoM3W7Vfflw==",
       "batBuoc": false,
       "ghiChu": "Cải thiện hiệu năng, sửa lỗi"
     },
     {
-      "maWeb": 26122201,
+      "maWeb": 26122202,
       "android": "3.0.40+201",
       "ios": null,
-      "url": "https://github.com/bs-ec/u_msb/releases/download/r26122201/p.bin",
-      "sha256": "ff47c9c8d8e0f5297069a9ab0b4afd1d14262d529b9f3876db170a08846128c0",
-      "sig": "tKKPgaMPxWUT2ZboxqGo8GeGrZ4MaEr+eqWMvtD2UMngPRtUco/5jLReBQZ5iET+KVKPFsi736q+X38qVntej1k7TgLfvJtx+TzJUGC5j7XcW9bxma6mO4DJPTdHXMmksuQ+0gQexMUePZVc0LjlOex7bftDNbY0kCB4dn4bZv/Cdi3C5PSoYVMchzVwfPPiowZcragjvubdfdkW07ROOqVcGrwQhcRfXwOgXvjsXR7rvEIi24GiHVO0T7yEvk837BzznNXKmh01vJwtIGmVLG0NCP4shl/N/BhBHH7vpeN3BjWeW1L8iCr8XMWu1j3g9FsWEahL1puAPyfl8quL6g==",
+      "url": "https://github.com/bs-ec/u_msb/releases/download/r26122202/p.bin",
+      "sha256": "f5133a88ca1b52277f54cc8196e98a4cd1a6484d2082bc72300f88b8aa2c0077",
+      "sig": "JPogzLJs4m6FW6MrsQoqqRtLnyqE/0GtyMV7da0Fi/qVBpghhKun9nebcCXxfvCuSg9XZI/pDLd0BMjuEmKo5piy6/041FGxpyFc2eJDNGasEKoyHwkmm7YYQhjbG+lVHPVFp/VbpQ93t+QRtaosbzIAOdCawR97ovepDFD/CXs/7zp+yq27xutxAvIoIjhH8eeBXRMa3fhc+P0NknK+WCNQiOF1XjfPwxe4+kKy+MulgORE0fH0zZh5PSQ5Norcavi+1T/NK+Ai1BBCH8rDDNQ8rKfLv75n7n8gLwsQCSXynQTigrTm1i3TgANV0b0gl0RvIekJWrgVeqnno3HeBw==",
       "batBuoc": false,
       "ghiChu": "Cải thiện hiệu năng, sửa lỗi"
     }
